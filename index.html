@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FRAME AI — Your Photos. Your Music. Your Story.</title>
+    <meta property="og:image" content="https://bolt.new/static/og_default.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png" />
+  </head>
+  <body>
+    <script>
+      // Support path-style reset links (/reset-password) by mapping them onto
+      // the app's hash route before React boots.
+      if (location.pathname.replace(/\/+$/, '') === '/reset-password' && !location.hash.startsWith('#/')) {
+        location.replace(location.origin + '/#/reset-password' + location.search);
+      }
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
